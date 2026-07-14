@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-space);
+  --font-mono: var(--font-jetbrains);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--danger);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --color-live: var(--live);
+  --color-elevated: var(--elevated);
+  --radius-xl: 0.75rem;
+  --radius-2xl: 0.875rem;
+}
+
+:root {
+  --background: #0a0e0f;
+  --foreground: #e7ecec;
+  --card: #12181a;
+  --card-foreground: #e7ecec;
+  --primary: #17b897;
+  --primary-foreground: #0a0e0f;
+  --secondary: #182022;
+  --secondary-foreground: #e7ecec;
+  --muted: #182022;
+  --muted-foreground: #95a3a3;
+  --border: rgba(255, 255, 255, 0.07);
+  --input: rgba(255, 255, 255, 0.14);
+  --ring: #17b897;
+  --accent: #17b897;
+  --accent-foreground: #0a0e0f;
+  --elevated: #1e282b;
+  --success: #7fd88b;
+  --danger: #e2635f;
+  --warning: #e0a83f;
+  --live: #7fd88b;
+  --radius: 0.75rem;
+}
+
+* { border-color: var(--border); }
+html { background: var(--background); color-scheme: dark; }
+body { background: var(--background); color: var(--foreground); font-family: var(--font-inter), sans-serif; }
+button, a { cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.font-heading { font-family: var(--font-space), sans-serif; }
+.brand-gradient { background: linear-gradient(120deg, #0f9b8e 0%, #5fcaa5 55%, #8fdb7a 100%); }
+.live-dot { animation: live-pulse 1.6s ease-in-out infinite; }
+@keyframes live-pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
